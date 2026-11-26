@@ -4,44 +4,44 @@ Hash: SHA512
 Origin: allddd.github.io/headscale-apt
 Label: allddd.github.io/headscale-apt
 Codename: unstable
-Date: Fri, 30 Oct 2026 12:38:25 UTC
+Date: Thu, 26 Nov 2026 21:20:21 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Unofficial Headscale APT repository (unstable)
 MD5Sum:
- 3a788f6563de5224ef0705824652ef14 913 main/binary-amd64/Packages
- 75b8b4027585d64e58dd37e4f5c6cbed 567 main/binary-amd64/Packages.gz
+ df304e6584746b53f90ce06429f28d26 913 main/binary-amd64/Packages
+ 2cccdec06822fc8dce10869963f7a457 566 main/binary-amd64/Packages.gz
  523a0342c397e7a773193287b879eb7d 173 main/binary-amd64/Release
- 45653c352a83f428e62f2094e80f4f08 883 main/binary-arm64/Packages
- 61edfd592163f9a7ee5115c05ca2bde4 552 main/binary-arm64/Packages.gz
+ eb36c0d511c72a3cd1ad21c63a8702d2 883 main/binary-arm64/Packages
+ 792d5fed15143de22fecd6c434b60430 556 main/binary-arm64/Packages.gz
  2a919c0dc8b7f918df6f9bab52215e1d 173 main/binary-arm64/Release
 SHA1:
- d194666dbfeac74617930cda7a2a7e7cce4f885e 913 main/binary-amd64/Packages
- 2024069e130cd6185ede13992d048934ced04732 567 main/binary-amd64/Packages.gz
+ 8576e2becb0f525652a674c3f96a52ab954848fd 913 main/binary-amd64/Packages
+ 2ba722fa9747b0cc0b53eb1598d17f277b328c4b 566 main/binary-amd64/Packages.gz
  6a8564db523b5c083afbf26280359e3ce84e1869 173 main/binary-amd64/Release
- d83305a2624c69ac2a249d72bfe809fa6970358f 883 main/binary-arm64/Packages
- b01530567547d7885829d30bee72f1157cef04eb 552 main/binary-arm64/Packages.gz
+ f2baa38659e0c0368c8da6ed4bd01621c618281b 883 main/binary-arm64/Packages
+ 3282ac098ecea8a1bad672c9d6053a49b4dc863c 556 main/binary-arm64/Packages.gz
  964e9d73a7983809ff00a886d91caa9e57ea4d47 173 main/binary-arm64/Release
 SHA256:
- 7b959b57bf285540166180510294cf53aadd32f319ac53f7ac7965d6677b3083 913 main/binary-amd64/Packages
- e6c59fc0e4ca724261b8bce9871c02fff0b8282361a08b29e567eb5dd9cb3dc4 567 main/binary-amd64/Packages.gz
+ e783634f49983e06ff6a7dbd6286d34a278eb29f16bec560340795cd1392bffc 913 main/binary-amd64/Packages
+ 32c1472389317a4e4b8362de9ec6066254148b7fbb0522fa03f4f7b228a69ef0 566 main/binary-amd64/Packages.gz
  003596dd56e1aef2a00a8b02c2a65d99e6b54d24cee7b64ab95ae6abca892fce 173 main/binary-amd64/Release
- 0b94f53dd52df684f20413ca5b70ab4fb0228defe28cfeaf188bc8875bf433c6 883 main/binary-arm64/Packages
- 6d9c0690a74a6e5df17bf52c0b1287ab0fd95890652e7ad7b717597cc273ef82 552 main/binary-arm64/Packages.gz
+ 05ed1d6473e990779dad9a3fafa129d87f85931dba2ae5eedaf3ec25b17cc849 883 main/binary-arm64/Packages
+ e68e26185e096e5b540b8ed04966431731c7f11528ebde39aba4b78aac387b7a 556 main/binary-arm64/Packages.gz
  c92727ddede0e4eb3b44e856263c7dd32ee9c56a99bb23748bf175fc0fc16e49 173 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEENsskK6xmoe/R5m4b8DSd97gLhXgFAmrkj8EACgkQ8DSd97gL
-hXgWkBAAmVWwTA12s5zFaD9w3nrXRUiMnQdKFMbvswqm/15l+TQHJCkxMeCi2DD8
-DyWGDVVbpObMLZmU8rGhqPWXgOqKFfcITitTtQIm9EnvyuTsUbtmF5lhvPXKrqcf
-w3Ajtqjmp7j3C3lvBA1qV/AQHOXhcDL0ecY+m5YEVFt29ErDxy0bkehwcHjrq3NH
-jvFHnF6BC3KUMR1sG9rp30kvC1FPIdqNhJux6ZrpAryJB6Zg6RcxkLi7iKmV6pnv
-aRmAO3iRpwIJx+PPhj/EbDnKzG/Qy/voER2apd2x3x4ORtLAzn01OwKq9Jf5NvI9
-HIogf27VoXdMH2vuKtLheODlz2ksKAWe+s3zsocMxSw42Kocb7JCP9J4SfNvwQvD
-hgIJxqdR60S5c5Oi2h1Hlp0KCWeIFfdaUG4VtTOR2zS23yjOxfYVUC94ywjr8Or8
-YA8Vzj/rWIKBXXdkB/Xz9Pwm5KjSYkLIdFyf9ZEHu01jX94W6+YEA6Qh7RXJ3WMc
-1dUMjHwVSSZwpnaGkRFiZhbmnjNZFXA/77U/hhQbIUjd0oqMiy5Vqeu+xTwyliV1
-L3dqfRf9lXATjFXIWuNqKDBVLdwZ6gCAm8GayeviTvemENZwsHge6H+dwzYCNX2m
-785F3hsxg4sYO+H5c5ZTPK0yAoeUc7MixSc6G3Vz+1wkb75OA98=
-=e9dP
+iQIzBAEBCgAdFiEENsskK6xmoe/R5m4b8DSd97gLhXgFAmsIopUACgkQ8DSd97gL
+hXgQcxAAkX0fEk4IFFtCvx7GWQJwl5/NJ7d2/tNtJdDFwowxu1Lp1M6vGCmDvyoN
+c+5sn7Sr/QKldT2cdwDa353uEsRVPM8oDXAwNc06mossRjzPAbd3e/uo43Jfmr64
+xrDMRqhSiOGvUaY/jjc0bpfBzEtonZxeVVwzqVxsshs7BRvOvb7qh5RurTAkk+DK
+itcuniDeRDYa4D2c8PjIIOQEQ6qOHgy0NFxX0QLq+J1JDmaqVePLwTGAYzXoB/CV
+AEgby+qWO7Lgpdv6VzUJQNHfNCh3cnjSdNAdEAprmwiuFHHx39N1g+rjB+rujQI5
+ZOu0xs+QO2UeP9UL0II8iOiyk4q5qI3vfTRqJ60kNRz4NP8sexaUaiCxdI3S2h+u
+fGUV4DtE/igp3QmC3S+kT8TkYLFPgCQLI3yn647gwHaKBJbJOYqPly9ZJ8Y7fCfq
+FZLI/wsyOoVSbbNK9sPkeU5h5SRiWKNxxo0l06HT18/tqqLc5JRWT6N2uOP8kHR3
+oxcPWBnDiiwHbrHAQLy2s7n6eg9fHvftWdwQU/l0DQWymHsWaVsv4frLxAZ9UFhb
+dsA3qrJIV04PegYJO2u37pvqidY9UDSj0HejF6Ifd2QCKIA2B0/3KfwUnyoVZT7R
+NbHw0J3xfAQnfZejfUTLojoIPi45jULalGz3ZVEx35j8h+lIwc0=
+=H0iD
 -----END PGP SIGNATURE-----
