@@ -1,17 +1,16 @@
 Package: headscale
-Version: 0.29.8
+Version: 0.30.0~alpha.1
 Architecture: amd64
-Architecture-Variant: amd64v1
 Maintainer: Kristoffer Dalby <kristoffer@dalby.cc>
-Installed-Size: 51335
+Installed-Size: 66096
 Homepage: https://github.com/juanfont/headscale
 Priority: optional
 Section: net
-Filename: pool/main/h/headscale/headscale_0.29.8_amd64.deb
-Size: 20184162
-SHA256: 11033dcbf681ff0d143fa1f4f9360ac69fe87d52e09228d4bd51c5d68577be50
-SHA1: c89927aa311c48ae79985ec94fc0074de65fd1d2
-MD5sum: 9685a0f6dda390b6c03f7b6367dbe007
+Filename: pool/main/h/headscale/headscale_0.30.0~alpha.1_amd64.deb
+Size: 24614132
+SHA256: 9c1057bc66e7b50fd7e6678e34890fb10b1d15f80e67de3f2d9dd9a6b9e0d4e2
+SHA1: a794330806e1733ce56439a11167cdc799d3ae8f
+MD5sum: 070f4c14960a2400b07d26a4b9147d62
 Description: Open source implementation of the Tailscale control server.
  Headscale aims to implement a self-hosted, open source alternative to the
  Tailscale control server. Headscale's goal is to provide self-hosters and
