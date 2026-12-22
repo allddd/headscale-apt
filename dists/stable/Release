@@ -1,28 +1,28 @@
 Origin: allddd.github.io/headscale-apt
 Label: allddd.github.io/headscale-apt
 Codename: stable
-Date: Thu, 26 Nov 2026 21:20:21 UTC
+Date: Tue, 22 Dec 2026 13:50:09 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Unofficial Headscale APT repository (stable)
 MD5Sum:
- df304e6584746b53f90ce06429f28d26 913 main/binary-amd64/Packages
- 2cccdec06822fc8dce10869963f7a457 566 main/binary-amd64/Packages.gz
+ 168cdd4928b7cf3c2f50c03f54c26372 883 main/binary-amd64/Packages
+ 08109f7f8ab64ba143b3fc7282dc7705 555 main/binary-amd64/Packages.gz
  7587e311fe9d7ce97103821505c29bef 171 main/binary-amd64/Release
- eb36c0d511c72a3cd1ad21c63a8702d2 883 main/binary-arm64/Packages
- 792d5fed15143de22fecd6c434b60430 556 main/binary-arm64/Packages.gz
+ b3b838bccd918acc4e24c14c9b1a8559 883 main/binary-arm64/Packages
+ adbb76d7e7db0f0dec402d7b574c393a 553 main/binary-arm64/Packages.gz
  fc05e15beb2b03e5e110ac09f066675c 171 main/binary-arm64/Release
 SHA1:
- 8576e2becb0f525652a674c3f96a52ab954848fd 913 main/binary-amd64/Packages
- 2ba722fa9747b0cc0b53eb1598d17f277b328c4b 566 main/binary-amd64/Packages.gz
+ 0b60e334ff8434a5c66a454049b51d78a9af475a 883 main/binary-amd64/Packages
+ 92c21b87d0803a9e710d1fa2e3994a568d74c97f 555 main/binary-amd64/Packages.gz
  33a449fe1878a91d026f3fb2363e6d9590ec65e4 171 main/binary-amd64/Release
- f2baa38659e0c0368c8da6ed4bd01621c618281b 883 main/binary-arm64/Packages
- 3282ac098ecea8a1bad672c9d6053a49b4dc863c 556 main/binary-arm64/Packages.gz
+ 64515aa62f253e8fc676521c4f4b61769b3b40a8 883 main/binary-arm64/Packages
+ c6eda75f637501da9c6e166e0f7cfc8023b2f691 553 main/binary-arm64/Packages.gz
  ae21b6e1726dc0c8f78ba283fe0f91de72606767 171 main/binary-arm64/Release
 SHA256:
- e783634f49983e06ff6a7dbd6286d34a278eb29f16bec560340795cd1392bffc 913 main/binary-amd64/Packages
- 32c1472389317a4e4b8362de9ec6066254148b7fbb0522fa03f4f7b228a69ef0 566 main/binary-amd64/Packages.gz
+ e45eff35fe43ca7d451db7077b24f1cf71968a502ec3b4e5df7a31beabfab407 883 main/binary-amd64/Packages
+ acf4bec29596824fd2b7544796d79d789c8df6439dd8d259ba71027bab01bad0 555 main/binary-amd64/Packages.gz
  8767d87108e93fd864dacd2b64bfbc9d4c5ce8583df11c2e7207dd327d71482a 171 main/binary-amd64/Release
- 05ed1d6473e990779dad9a3fafa129d87f85931dba2ae5eedaf3ec25b17cc849 883 main/binary-arm64/Packages
- e68e26185e096e5b540b8ed04966431731c7f11528ebde39aba4b78aac387b7a 556 main/binary-arm64/Packages.gz
+ 7fea4416b08bc4eb89685802952b00156fb38f5aeb881b69da3721a0538ef689 883 main/binary-arm64/Packages
+ 5469e221a84f3e7ea42df0d29ec0584ca315aa880c6250a06e5229ad5815a763 553 main/binary-arm64/Packages.gz
  b7b8c17d5442f5863855c885e5876f05e9b14fd038e280bdaaa83d21a3bd9290 171 main/binary-arm64/Release
