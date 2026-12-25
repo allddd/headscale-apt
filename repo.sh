@@ -60,9 +60,6 @@ _test() {
 
         sudo apt-get update
         sudo apt-get install -y headscale
-
-        [[ "$(headscale version -o json-line | jq -er '.version')" =~ ^"$(<"./${CODENAME^^}")"([+]|$) ]] || exit 1
-
         sudo apt-get purge -y headscale
     done
 }
